@@ -84,3 +84,22 @@ document.write("Cities list: " + cities + "<br><br>");
 var selectedCities = cities.slice(2, 4);
 
 document.write("Selected cities list: " + selectedCities);
+
+//Program to create a single string.// USE ARRAY JOIN METHOD
+var arr = ["This","is","my","cat"];
+document.write("<br> Array: <br>" + arr + "<br><br>");
+
+var result = arr.join(" ");
+document.write("srting: <br>" + result);
+
+//Create an array in which they were stored FIFO.//
+var devices = ["Keyboard","Mouse","Printer","Monitor"];
+document.write("<br> Devices: <br>"+ devices + "<br><br>");
+document.write("Out:<br>" + devices.shift() + "<br>");
+document.write("Out:<br>" + devices.shift() + "<br>");
+document.write("Out:<br>" + devices.shift() + "<br>");
+document.write("Out:<br>" + devices.shift());
+
+
+//Program to store phone manufactures.//
+
